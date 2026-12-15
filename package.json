@@ -1,0 +1,11 @@
+{
+  "name": "cua-app-lock",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test --test-force-exit --test-timeout=20000 test/*.test.mjs"
+  }
+}
